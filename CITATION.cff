@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Monteclar Open Data: Free-Demo RNG Session Telemetry & Published RTP Specifications"
+message: "If you use these datasets, please cite Monteclar and link to the canonical URL."
+type: dataset
+authors:
+  - name: "Monteclar editorial desk"
+    website: "https://monteclar.com/en/about"
+  - given-names: "Chris"
+    family-names: "Brandon"
+    affiliation: "Monteclar"
+url: "https://monteclar.com/data/played-slots.csv"
+repository-code: "https://github.com/chris777-star/monteclar-open-data"
+license: CC-BY-4.0
+date-released: "2026-12-11"
+keywords:
+  - rtp
+  - rng
+  - open-data
+  - slot-telemetry
+  - casino-transparency
